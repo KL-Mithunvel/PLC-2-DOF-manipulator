@@ -1,0 +1,4 @@
+# Sound + vibration with NI 9234 (also needs the NI-DAQmx driver from ni.com)
+nidaqmx>=1.0
+numpy>=1.26
+matplotlib>=3.8
