@@ -42,5 +42,8 @@ Ordered by what unblocks the most. Session details and checkboxes for the first 
 3. Tamper-detection study: record a run with a modified ladder (on a copy, never the machine program without a backup) and test whether divergence flags it.
 4. Paper figures script from `analysis/` and `shadow/` outputs.
 
+## G. Sound and vibration
+See [DAQ_STATUS.md](DAQ_STATUS.md): reboot check, NI 9234 hardware check, first recordings.
+
 ## Rules to keep
 Read-only to the PLC (the reader has no write path), no changes to the machine program without a backup, e-stop reachable, VNC view-only, never commit passwords.
